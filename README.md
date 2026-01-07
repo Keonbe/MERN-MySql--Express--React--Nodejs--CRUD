@@ -1,4 +1,4 @@
-# 📱 MERN User Management System
+# Mysql, EexpressJs, ReactJS, Nodejs User Management System
 
 **A full-stack CRUD application for managing user data built with MySQL, Express.js, React, and Node.js**
 
@@ -6,7 +6,7 @@
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [Project Overview](#-project-overview)
 - [System Features](#-system-features)
@@ -22,7 +22,7 @@
 
 ---
 
-## 📋 Project Overview
+## Project Overview
 
 This is a full-stack **User Management CRUD (Create, Read, Update, Delete)** application developed as an experimental project exploring the MERN stack (MySQL, Express.js, React, Node.js). The system demonstrates a complete client-server architecture with a relational database backend, enabling users to perform all basic CRUD operations on user records.
 
@@ -60,9 +60,9 @@ This application provides a complete user management interface where users can:
 
 ---
 
-## ✨ System Features
+## System Features
 
-### 👥 User Management Dashboard
+### User Management Dashboard
 
 - **View All Users** - Display complete user list in an organized, sortable table
 - **Create New User** - Add new users with real-time validation and instant database updates
@@ -70,7 +70,7 @@ This application provides a complete user management interface where users can:
 - **Edit User Information** - Modify name and email with validation and error handling
 - **Delete User Records** - Remove users from the system with confirmation dialogs
 
-### 🔄 API Operations
+### API Operations
 
 - **GET /** - Retrieve all users from database
 - **POST /user** - Create a new user record
@@ -80,7 +80,7 @@ This application provides a complete user management interface where users can:
 
 ---
 
-## 🔑 Key Components
+## Key Components
 
 ### Frontend Components
 
@@ -178,7 +178,7 @@ Status: 200 (success) | 500 (error)
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
 ### Application Flow
 
@@ -235,7 +235,7 @@ graph TD
 
 ---
 
-## 📥 Installation Guide
+## Installation Guide
 
 ### Prerequisites
 
@@ -371,7 +371,7 @@ npm start
 
 ---
 
-## 🗄️ Database Schema
+## Database Schema
 
 ### Entity Relationship Diagram
 
@@ -422,7 +422,7 @@ INSERT INTO user (Name, Email) VALUES
 
 ---
 
-## 📚 API Documentation
+## API Documentation
 
 For comprehensive API documentation including:
 - Detailed endpoint specifications
@@ -431,7 +431,7 @@ For comprehensive API documentation including:
 - Error handling
 - Complete implementation examples
 
-**👉 [See Full API Documentation](./DOCUMENTATION.md#backend-expressjs-server)**
+**[See Full API Documentation](./DOCUMENTATION.md#backend-expressjs-server)**
 
 ### Quick Reference
 
@@ -451,7 +451,7 @@ http://localhost:8081
 
 ---
 
-## 🎥 Video Tutorial
+## Video Tutorial
 
 Follow along with this comprehensive tutorial that covers the entire MERN stack setup:
 
@@ -531,7 +531,7 @@ Solution:
 
 ---
 
-## 📝 Development Guidelines
+## Development Guidelines
 
 ### Project Structure
 
@@ -641,26 +641,6 @@ const MAX_USERS = 100;
     export default Home;
     ```
 
-### Git Workflow
-
-**Branch Naming:**
-```
-feature/user-authentication
-bugfix/api-connection-error
-hotfix/critical-database-issue
-docs/update-readme
-```
-
-**Commit Messages:**
-```
-feat: Add user authentication module
-fix: Resolve database connection timeout
-docs: Update installation guide
-style: Format code according to style guide
-refactor: Simplify user service logic
-test: Add unit tests for API endpoints
-```
-
 ### Code Quality
 
 - Use consistent indentation (2 or 4 spaces)
@@ -668,30 +648,6 @@ test: Add unit tests for API endpoints
 - Keep functions small and focused
 - Validate user input on both frontend and backend
 - Handle errors gracefully with user-friendly messages
-
----
-
-## 🚀 Future Enhancements
-
-### Planned Features
-
-1. **User Authentication** - Login/logout functionality with JWT tokens
-2. **Search & Filter** - Advanced user search with name and email filters
-3. **Pagination** - Handle large user lists with page navigation
-4. **User Roles** - Admin and regular user permissions
-5. **Email Verification** - Email confirmation for new registrations
-6. **Export to CSV** - Download user data as CSV file
-7. **Dark Mode** - Theme switching for user preference
-8. **Real-time Notifications** - Toast notifications for user actions
-
-### Known Limitations
-
-- No user authentication system (public access to all operations)
-- Single database table (no relationships or normalization)
-- No pagination for large datasets
-- Basic error handling without detailed logging
-- No input sanitization against SQL injection (use parameterized queries in production)
-- Limited to CRUD operations only
 
 ---
 
@@ -725,7 +681,7 @@ const sanitizedInput = sanitize(userInput);
 
 ---
 
-## 📦 Dependencies
+## Dependencies
 
 ### Backend Dependencies
 
@@ -771,38 +727,6 @@ const sanitizedInput = sanitize(userInput);
 | **bootstrap** | CSS framework | - | ✅ |
 | **react-scripts** | Build tools | - | ✅ |
 
----
-
-## 📄 License
-
-This project is developed for **educational purposes** as part of learning the MERN stack.
-
-**License Type:** MIT (Open Source)
-
-```
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, and sublicense.
-```
-
----
-
-## 👥 Contributors
-
-**Developed by:** Your Name(s)  
-**Project Type:** Educational - MERN Stack Experimentation  
-**Year:** 2026  
-**Platform:** Full-Stack Web Application  
-
----
-
-## 🙏 Acknowledgments
-
-- 🎥 **Tutorial Credit:** [YouTube Tutorial by Shahar Yaar](https://www.youtube.com/watch?v=y5NvOade3sk)
-- 📚 **Documentation:** Comprehensive guide included in DOCUMENTATION.md
-- 🛠️ **Technologies:** React, Express.js, Node.js, MySQL communities
-- 💡 **Inspiration:** Modern web application development practices
 
 ### Resources Used
 
@@ -816,9 +740,7 @@ to use, copy, modify, merge, publish, distribute, and sublicense.
 
 <div align="center">
 
-### 🎉 Thanks for exploring this MERN application!
-
-Made with ❤️ by a developer learning the MERN stack
+Made with ❤️ by a developer learning the new stacks
 
 [⬆ Back to Top](#-mern-user-management-system)
 
