@@ -1,4 +1,4 @@
-# Mysql, EexpressJs, ReactJS, Nodejs User Management System
+# Mysql, ExpressJs, ReactJS, Nodejs User Management System
 
 **A full-stack CRUD application for managing user data built with MySQL, Express.js, React, and Node.js**
 
